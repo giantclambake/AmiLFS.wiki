@@ -49,9 +49,9 @@ This is the default location for the XML file mentioned above, which contains th
 
 <br>
 
-### A note on WHDLoad Kickstart files (Maximising Booter Compatibility)
+### A note on WHDLoad Kickstart files (Maximizing Booter Compatibility)
 
-Some WHDLoad games require Kickstart files to be made available in `Devs:Kickstarts` of the emulated HD booter process. These files can either be manually copied into `save-data/Kickstarts` directory, or otherwise you can use the Amiberry GUI to attempt to make 'symlinks' to these files, by providing the Amiga rom image files detailed below, and copying them into your Amiberry Kickstart or System ROMs: location in the Paths panel, and clicking on the Rescan Paths button.
+Some WHDLoad games require Kickstart files to be made available in `Devs:Kickstarts` of the emulated HD booter process. These files can either be manually copied into `save-data/Kickstarts` directory, or otherwise you can use the Amiberry GUI to attempt to make 'symlinks' to these files, by providing the Amiga rom image files detailed below, and copying them into your Amiberry Kickstart (or System ROMs:) location set in the Paths panel, and clicking on the Rescan Paths button to create the required symlinks.
 
 For maximum compatibility it is recommended to have the following files
 
