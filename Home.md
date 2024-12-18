@@ -14,7 +14,7 @@ Note: Although Amiberry permits the parsing of .ZIP files into the command line,
 
 Amiberry will automatically mount the boot-data.zip archive (see below) to be used for the HD booter process, and the game data to the emulated system for easy loading. It will also attempt to select appropriate settings for the game, based on the information available in the XML file, if it finds a match. The check is done first by filename and if that fails, by the SHA1 checksum value. Note that if a config.uae file exists in the selected Configurations path, of the same name (without the .lha extension), it will be used to select the emulation settings.
 
-The WHDLoad booter will use an A600HD (Kickstart 2.05) config for OCS/ECS titles, and an A1200 (Kickstart 3.x) config for AGA titles. **These kickstarts are therefore essential for the booter to work.**
+The WHDLoad booter will use an A600HD (Kickstart 2.05) config for OCS/ECS titles, and an A1200 (Kickstart 3.x) config for AGA titles. **These kickstarts are therefore essential for the booter to work.** (see the Maximizing Booter Compatibility section below)
 
 Some games might override these default options, if they require to do so for compatibility reasons. E.g. a non-AGA game might run better under an A1200 config, so Amiberry will consult with the "best-known" settings from the XML (or associated config.uae file) when choosing the settings to apply.
 
