@@ -4,7 +4,7 @@ The game/demo whdload.lha files, can be loaded via the Amiberry GUI, using eithe
 
 You can also direct-load any suitable whdload.lha <file> from the command line;
 
-amiberry `[--autoload] <file>`
+`amiberry [--autoload] <file>`
 
 Note: Although Amiberry permits the parsing of .ZIP files into the command line, **RetroPie does not currently handle WHDLoad files in this format**, and we advise the use of .LHA format files only. Currently available resources for WHDLoad games are provided as .LHA, and .ZIP support is included for legacy compatibility only. That being said, Amiberry will happily load WHDLoad packed games using the `.zip` file type, if you use `--autoload <file>` option.
 
