@@ -2,7 +2,7 @@ The WHDLoad AutoBooter is an Amiberry feature, designed to allow games/demos ins
 
 The game/demo whdload.lha files, can be loaded via the Amiberry GUI, using either the Quickstart or the WHDLoad panels, and in the latter case, whdload.lha files that support Custom options, can be set directly before starting the emulation.   
 
-You can also direct-load any suitable whdload.lha <file> from the command line;
+You can also direct-load any suitable whdload.lha `<file>` from the command line;
 
 `amiberry [--autoload] <file>`
 
